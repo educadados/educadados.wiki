@@ -1,1 +1,0 @@
-# EducaDados - Conhecendo o projeto
